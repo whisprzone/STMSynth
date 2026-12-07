@@ -1,0 +1,15 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Local IDE & debugger settings
+.settings/
+*.launch
+.metadata/
