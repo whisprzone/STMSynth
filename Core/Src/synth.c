@@ -2,7 +2,7 @@
  * synth.c
  *
  *  Created on: 3 Nov 2026
- *      Author: penis
+ *      Author: surya
  */
 
 #include "synth.h"
