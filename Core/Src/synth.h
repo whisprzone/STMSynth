@@ -2,7 +2,7 @@
  * synth.h
  *
  *  Created on: 3 Nov 2026
- *      Author: penis
+ *      Author: surya
  */
 
 #ifndef SRC_SYNTH_H_
